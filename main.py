@@ -11,6 +11,7 @@ ENTRY = (
 
 
 def main() -> None:
+    assert 1 <= len(ENTRY) <= 280, "entry must fit the one-line gate"
     output = Path("/output/entry.txt")
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(ENTRY + "\n", encoding="utf-8")
